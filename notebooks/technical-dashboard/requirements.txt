@@ -68,7 +68,7 @@ distributed==2022.2.1
 dlib==19.24.0
 dm-tree==0.1.8
 dnspython==2.3.0
-docutils==0.16
+docutils==0.23.1
 dopamine-rl==1.0.5
 earthengine-api==0.1.340
 easydict==1.10
